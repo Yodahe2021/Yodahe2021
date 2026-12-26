@@ -4,7 +4,7 @@
 
 Addis Ababa, Ethiopia
 
-I build tools that replace manual work with reliable digital workflows, backed by a grounding in networking and systems. I also develop data and machine learning projects, many of them focused on finance and on Ethiopia.
+I build tools that replace manual work with reliable digital workflows. I previously worked as a network administrator, so I also understand the infrastructure those systems run on. I also develop data and machine learning projects, many of them focused on finance and on Ethiopia.
 
 [Portfolio](https://yodahe-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/yodahetsegaye)
 
@@ -15,7 +15,7 @@ I build tools that replace manual work with reliable digital workflows, backed b
 | Workflow automation | Power Apps, Power Automate, Dataverse, SharePoint, n8n |
 | Data and machine learning | Python, pandas, scikit-learn, Jupyter, dbt, PostgreSQL |
 | Web and deployment | TypeScript, React, Next.js, FastAPI, Docker |
-| Networking and infrastructure | Cisco networking, systems, troubleshooting |
+| Networking and infrastructure | Network administration, Cisco networking, systems, troubleshooting |
 
 ## Selected projects
 
