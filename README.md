@@ -1,9 +1,9 @@
 # Yodahe Tsegaye
 
-**IT Support Engineer building workflow automation and data solutions**
+**Workflow automation and data solutions developer**
 Addis Ababa, Ethiopia
 
-I work in IT support, networking and systems, and I build tools that replace manual work with reliable digital workflows. I also develop data and machine learning projects, many of them focused on finance and on Ethiopia.
+I build tools that replace manual work with reliable digital workflows, backed by a grounding in networking and systems. I also develop data and machine learning projects, many of them focused on finance and on Ethiopia.
 
 [Portfolio](https://yodahe-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/yodahetsegaye)
 
@@ -14,7 +14,7 @@ I work in IT support, networking and systems, and I build tools that replace man
 | Workflow automation | Power Apps, Power Automate, Dataverse, SharePoint, n8n |
 | Data and machine learning | Python, pandas, scikit-learn, Jupyter, dbt, PostgreSQL |
 | Web and deployment | TypeScript, React, Next.js, FastAPI, Docker |
-| IT and infrastructure | Cisco networking, systems support, troubleshooting |
+| Networking and infrastructure | Cisco networking, systems, troubleshooting |
 
 ## Selected projects
 
