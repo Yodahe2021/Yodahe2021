@@ -1,6 +1,7 @@
 # Yodahe Tsegaye
 
 **Workflow automation and data solutions developer**
+
 Addis Ababa, Ethiopia
 
 I build tools that replace manual work with reliable digital workflows, backed by a grounding in networking and systems. I also develop data and machine learning projects, many of them focused on finance and on Ethiopia.
