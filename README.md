@@ -21,7 +21,6 @@ I build tools that replace manual work with reliable digital workflows. I previo
 
 | Project | What it does |
 |---|---|
-| [Medical Telegram Warehouse](https://github.com/Yodahe2021/medical-telegram-warehouse) | Data pipeline for public Ethiopian medical Telegram channels, using dbt, PostgreSQL, YOLOv8, Dagster and FastAPI (in development) |
 | [Fraud Detection](https://github.com/Yodahe2021/fraud-detection) | Fraud models for e-commerce and card transactions, designed for highly imbalanced data |
 | [Ethiopia Financial Inclusion Forecast](https://github.com/Yodahe2021/ethiopia-fi-forecast) | Forecasts account access and digital payment use in Ethiopia through 2027 |
 | [Complaint Search for RAG](https://github.com/Yodahe2021/rag-complaint-chatbot) | Semantic search over consumer finance complaints, using Sentence Transformers and FAISS |
